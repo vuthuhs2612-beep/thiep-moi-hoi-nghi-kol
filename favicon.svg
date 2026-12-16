@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="shieldCobalt" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B2E7A" />
+      <stop offset="100%" stop-color="#071A45" />
+    </linearGradient>
+    <linearGradient id="brassGold" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D7B574" />
+      <stop offset="100%" stop-color="#B68B4C" />
+    </linearGradient>
+  </defs>
+  <path d="M32 4L10 13V30.5C10 44.6 19.4 55.6 32 60C44.6 55.6 54 44.6 54 30.5V13L32 4Z" fill="url(#shieldCobalt)" stroke="url(#brassGold)" stroke-width="2.5" />
+  <text x="32" y="38" text-anchor="middle" fill="#F6E6C2" font-family="Georgia, serif" font-weight="700" font-size="17" letter-spacing="1">KOL</text>
+</svg>
