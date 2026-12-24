@@ -1,14 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <defs>
-    <linearGradient id="shieldCobalt" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+    <linearGradient id="shieldCyber" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0B2E7A" />
-      <stop offset="100%" stop-color="#071A45" />
+      <stop offset="100%" stop-color="#050F28" />
     </linearGradient>
-    <linearGradient id="brassGold" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#D7B574" />
-      <stop offset="100%" stop-color="#B68B4C" />
+    <linearGradient id="cyanEdge" x1="10" y1="4" x2="54" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0EA5E9" />
     </linearGradient>
   </defs>
-  <path d="M32 4L10 13V30.5C10 44.6 19.4 55.6 32 60C44.6 55.6 54 44.6 54 30.5V13L32 4Z" fill="url(#shieldCobalt)" stroke="url(#brassGold)" stroke-width="2.5" />
-  <text x="32" y="38" text-anchor="middle" fill="#F6E6C2" font-family="Georgia, serif" font-weight="700" font-size="17" letter-spacing="1">KOL</text>
+  <path d="M32 4L10 13V30.5C10 44.6 19.4 55.6 32 60C44.6 55.6 54 44.6 54 30.5V13L32 4Z" fill="url(#shieldCyber)" stroke="url(#cyanEdge)" stroke-width="2.5" />
+  <path d="M18 16.5L32 10.5L46 16.5" stroke="#B91C1C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="32" cy="10.5" r="2.2" fill="#EF4444" />
+  <text x="32" y="39" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="16" letter-spacing="1.2">KOL</text>
+  <rect x="20" y="43.5" width="24" height="2" rx="1" fill="#38BDF8" opacity="0.85" />
 </svg>
